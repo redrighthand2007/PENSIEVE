@@ -1,6 +1,6 @@
 # PENSIEVE: Progress Tracker
 
-Every step of building PENSIEVE, from an empty folder to the full vision in [VISION.md](VISION.md).
+Every step of building PENSIEVE, from an empty folder to the full vision in [VISION.md](../VISION.md).
 
 **Done:** ✅ done · 👉 doing now · ⬜ not started
 **Learned:** ✅ I can explain it in my own words · ⬜ not yet
